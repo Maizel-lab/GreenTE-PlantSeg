@@ -1,6 +1,10 @@
 # Special Folder
 Datasets/
 
+# Keynotes & PPT
+*.key
+*.ppt
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
